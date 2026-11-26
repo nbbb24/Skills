@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 
-SKILL_NAMES = ("pr-insights", "readme-sync-from-prs")
+SKILL_NAMES = ("pr-insights", "readme-sync-from-prs", "pr-code-review")
 
 
 def main():
